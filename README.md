@@ -55,5 +55,5 @@ Open http://localhost:3000 to view in browser.
 This project is licensed under the MIT License.
 
 👤 Author
-Shaurya Tiwari
+Aditya Mathur
 GitHub: Coder-sojo
